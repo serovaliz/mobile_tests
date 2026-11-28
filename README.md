@@ -22,12 +22,6 @@
 | `successfulOnboardingScreenSearchTest` | Прохождение всех экранов онбординга (свайпы/клики по "Forward"), пропуск обучения ("Skip") и успешный поиск статьи "Appium" |
 
 
-## <img width="4%" style="vertical-align:middle" title="Allure-Report" src="media/logo/Allure_Report.svg"> Пример Allure-Report
-
-<p align="center">
-<img title="Allure-отчёт" src="media/screens/Allure.png">
-</p>
-
 ## Пример локального запуска
 
 <p align="center">
