@@ -31,5 +31,5 @@
 ## Пример локального запуска
 
 <p align="center">
-<img title="Локальный запуск" src="media/screens/Allure.png">
+<img title="Локальный запуск" src="media/screens/Анимация.gif">
 </p>
