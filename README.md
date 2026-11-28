@@ -27,3 +27,9 @@
 <p align="center">
 <img title="Allure-отчёт" src="media/screens/Allure.png">
 </p>
+
+## Пример локального запуска
+
+<p align="center">
+<img title="Локальный запуск" src="media/screens/Allure.png">
+</p>
