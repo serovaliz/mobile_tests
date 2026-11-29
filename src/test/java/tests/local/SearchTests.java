@@ -5,6 +5,7 @@ import io.qameta.allure.Owner;
 import io.qameta.allure.Severity;
 import io.qameta.allure.SeverityLevel;
 import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import static com.codeborne.selenide.CollectionCondition.sizeGreaterThan;
@@ -15,6 +16,7 @@ import static io.qameta.allure.Allure.step;
 
 public class SearchTests extends TestBase {
 
+    @Tag("Local")
     @Owner("serovaliz")
     @DisplayName("Поиск в приложении Wikipedia")
     @Severity(SeverityLevel.NORMAL)
@@ -33,6 +35,7 @@ public class SearchTests extends TestBase {
                         .shouldHave(sizeGreaterThan(0)));
     }
 
+    @Tag("Local")
     @Owner("serovaliz")
     @DisplayName("Проверка прохождения онбординга и поиска статьи 'Appium'")
     @Severity(SeverityLevel.NORMAL)
