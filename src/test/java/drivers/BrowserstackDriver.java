@@ -23,8 +23,8 @@ public class BrowserstackDriver implements WebDriverProvider {
         MutableCapabilities caps = new MutableCapabilities();
 
 
-        caps.setCapability("app", config.app());
-        caps.setCapability("deviceName", config.device());
+        caps.setCapability("appium:app", config.app());
+        caps.setCapability("appium:deviceName", config.device());
         caps.setCapability("platformName", "Android");
 
         // BrowserStack-специфичные параметры (внутри bstack:options)
