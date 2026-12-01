@@ -22,21 +22,14 @@ public class BrowserstackDriver implements WebDriverProvider {
     public WebDriver createDriver(@Nonnull Capabilities capabilities) {
         MutableCapabilities caps = new MutableCapabilities();
 
-
-        caps.setCapability("appium:app", config.app());
-        caps.setCapability("appium:deviceName", config.device());
-        caps.setCapability("platformName", "Android");
-
-        // BrowserStack-специфичные параметры (внутри bstack:options)
-        MutableCapabilities bstack = new MutableCapabilities();
-        bstack.setCapability("userName", config.user());
-        bstack.setCapability("accessKey", config.key());
-        bstack.setCapability("osVersion", config.osVersion());
-        bstack.setCapability("projectName", config.project());
-        bstack.setCapability("buildName", config.build());
-        bstack.setCapability("sessionName", config.name());
-
-        caps.setCapability("bstack:options", bstack);
+        caps.setCapability("browserstack.user", config.user());
+        caps.setCapability("browserstack.key", config.key());
+        caps.setCapability("app", config.app());
+        caps.setCapability("device", config.device());
+        caps.setCapability("os_version", config.osVersion());
+        caps.setCapability("project", config.project());
+        caps.setCapability("build", config.build());
+        caps.setCapability("name", config.name());
 
         try {
             return new RemoteWebDriver(new URL(config.url()), caps);

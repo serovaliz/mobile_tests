@@ -29,17 +29,13 @@ public class TestBase {
 
     @AfterEach
     void addAttachments() {
+        String sessionId = Selenide.sessionId().toString();
+        System.out.println(sessionId);
 
-        if (com.codeborne.selenide.WebDriverRunner.hasWebDriverStarted()) {
-            String sessionId = Selenide.sessionId().toString();
-            System.out.println("Session ID: " + sessionId);
+//        Attach.screenshotAs("Last screenshot"); // todo fix
+        Attach.pageSource();
+        closeWebDriver();
 
-            Attach.pageSource();
-            closeWebDriver();
-
-            if (sessionId != null) {
-                Attach.addVideo(sessionId);
-            }
-        }
+        Attach.addVideo(sessionId);
     }
 }
