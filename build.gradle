@@ -51,6 +51,56 @@ tasks.withType(Test) {
     } else {
         useJUnitPlatform()
     }
+    pipeline {
+
+        agent any
+
+        stages {
+
+            stage('Run tests') {
+
+                steps {
+
+                    withCredentials([
+
+                            string(
+
+                                    credentialsId: 'browserstack-user',
+
+                                    variable: 'BROWSERSTACK_USER'
+
+                            ),
+
+                            string(
+
+                                    credentialsId: 'browserstack-key',
+
+                                    variable: 'BROWSERSTACK_KEY'
+
+                            )
+
+                    ]) {
+
+                        sh '''
+
+                        ./gradlew clean test \
+
+                        -Dbrowserstack.user="$BROWSERSTACK_USER" \
+
+                        -Dbrowserstack.key="$BROWSERSTACK_KEY"
+
+                    '''
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    }
+
 
     testLogging {
         lifecycle {
