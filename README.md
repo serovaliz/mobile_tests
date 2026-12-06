@@ -8,7 +8,7 @@
 <img width="6%" title="IntelliJ IDEA" src="media/logo/Intelij_IDEA.svg">
 <img width="6%" title="Java" src="media/logo/Java.svg">
 <img width="6%" title="Selenide" src="media/logo/Selenide.svg">
-<img width="6%" title="Appium" src="media/logo/Appium.svg">
+<img width="6%" title="Appium" src="media/logo/appium.svg">
 <img width="6%" title="Allure Report" src="media/logo/Allure_Report.svg">
 <img width="6%" title="Gradle" src="media/logo/Gradle.svg">
 <img width="6%" title="JUnit5" src="media/logo/JUnit5.svg">
