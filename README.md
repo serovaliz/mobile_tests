@@ -1,6 +1,6 @@
 # UI-автотесты для мобильного приложения Wikipedia (Appium)
 
-Мобильные UI-тесты для Android-приложения Wikipedia (Alpha-версия) с применением паттерна Page Object (опционально) и фреймворка Selenide (в связке с Appium).
+Мобильные UI-тесты для Android-приложения Wikipedia (Alpha-версия) с применением паттерна Page Object и фреймворка Selenide (в связке с Appium).
 
 ## Стек
 
